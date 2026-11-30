@@ -1,69 +1,17 @@
 {
-  "generatedAt": "2026-11-02T09:15:49.814Z",
+  "generatedAt": "2026-11-30T14:53:30.570Z",
   "repository": {
     "owner": "GladysAssistant",
     "name": "Gladys",
     "url": "https://github.com/GladysAssistant/Gladys",
-    "stars": 3268,
-    "forks": 333,
-    "openIssues": 48,
+    "stars": 3285,
+    "forks": 338,
+    "openIssues": 35,
     "watchers": 71,
     "createdAt": "2015-06-05T11:10:33Z",
-    "pushedAt": "2026-11-02T08:53:11Z"
+    "pushedAt": "2026-11-30T13:55:47Z"
   },
   "weeks": [
-    {
-      "w": 1762646400,
-      "t": 9,
-      "d": [
-        0,
-        5,
-        1,
-        0,
-        0,
-        3,
-        0
-      ]
-    },
-    {
-      "w": 1763251200,
-      "t": 5,
-      "d": [
-        1,
-        3,
-        0,
-        0,
-        1,
-        0,
-        0
-      ]
-    },
-    {
-      "w": 1763856000,
-      "t": 1,
-      "d": [
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0
-      ]
-    },
-    {
-      "w": 1764460800,
-      "t": 4,
-      "d": [
-        0,
-        1,
-        0,
-        3,
-        0,
-        0,
-        0
-      ]
-    },
     {
       "w": 1765065600,
       "t": 20,
@@ -508,9 +456,9 @@
     },
     {
       "w": 1785628800,
-      "t": 62,
+      "t": 61,
       "d": [
-        14,
+        13,
         16,
         5,
         2,
@@ -521,10 +469,10 @@
     },
     {
       "w": 1786233600,
-      "t": 78,
+      "t": 77,
       "d": [
         0,
-        22,
+        21,
         12,
         0,
         4,
@@ -677,10 +625,62 @@
     },
     {
       "w": 1793491200,
-      "t": 3,
+      "t": 35,
       "d": [
         3,
+        25,
         0,
+        0,
+        0,
+        7,
+        0
+      ]
+    },
+    {
+      "w": 1794096000,
+      "t": 38,
+      "d": [
+        0,
+        5,
+        5,
+        1,
+        1,
+        26,
+        0
+      ]
+    },
+    {
+      "w": 1794700800,
+      "t": 52,
+      "d": [
+        2,
+        12,
+        4,
+        1,
+        4,
+        29,
+        0
+      ]
+    },
+    {
+      "w": 1795305600,
+      "t": 29,
+      "d": [
+        1,
+        19,
+        4,
+        0,
+        0,
+        3,
+        2
+      ]
+    },
+    {
+      "w": 1795910400,
+      "t": 10,
+      "d": [
+        3,
+        7,
         0,
         0,
         0,
@@ -695,58 +695,6 @@
       "name": "Gladys",
       "url": "https://github.com/GladysAssistant/Gladys",
       "weeks": [
-        {
-          "w": 1762646400,
-          "t": 1,
-          "d": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            1,
-            0
-          ]
-        },
-        {
-          "w": 1763251200,
-          "t": 3,
-          "d": [
-            1,
-            1,
-            0,
-            0,
-            1,
-            0,
-            0
-          ]
-        },
-        {
-          "w": 1763856000,
-          "t": 0,
-          "d": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        {
-          "w": 1764460800,
-          "t": 1,
-          "d": [
-            0,
-            1,
-            0,
-            0,
-            0,
-            0,
-            0
-          ]
-        },
         {
           "w": 1765065600,
           "t": 16,
@@ -1191,9 +1139,9 @@
         },
         {
           "w": 1785628800,
-          "t": 55,
+          "t": 54,
           "d": [
-            13,
+            12,
             13,
             5,
             2,
@@ -1204,10 +1152,10 @@
         },
         {
           "w": 1786233600,
-          "t": 72,
+          "t": 71,
           "d": [
             0,
-            22,
+            21,
             12,
             0,
             1,
@@ -1360,10 +1308,62 @@
         },
         {
           "w": 1793491200,
-          "t": 1,
+          "t": 23,
           "d": [
             1,
+            15,
             0,
+            0,
+            0,
+            7,
+            0
+          ]
+        },
+        {
+          "w": 1794096000,
+          "t": 27,
+          "d": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            25,
+            0
+          ]
+        },
+        {
+          "w": 1794700800,
+          "t": 39,
+          "d": [
+            1,
+            11,
+            3,
+            1,
+            2,
+            21,
+            0
+          ]
+        },
+        {
+          "w": 1795305600,
+          "t": 18,
+          "d": [
+            0,
+            11,
+            2,
+            0,
+            0,
+            3,
+            2
+          ]
+        },
+        {
+          "w": 1795910400,
+          "t": 9,
+          "d": [
+            2,
+            7,
             0,
             0,
             0,
@@ -1378,58 +1378,6 @@
       "name": "v4-website",
       "url": "https://github.com/GladysAssistant/v4-website",
       "weeks": [
-        {
-          "w": 1762646400,
-          "t": 7,
-          "d": [
-            0,
-            5,
-            0,
-            0,
-            0,
-            2,
-            0
-          ]
-        },
-        {
-          "w": 1763251200,
-          "t": 1,
-          "d": [
-            0,
-            1,
-            0,
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        {
-          "w": 1763856000,
-          "t": 1,
-          "d": [
-            0,
-            0,
-            0,
-            0,
-            1,
-            0,
-            0
-          ]
-        },
-        {
-          "w": 1764460800,
-          "t": 3,
-          "d": [
-            0,
-            0,
-            0,
-            3,
-            0,
-            0,
-            0
-          ]
-        },
         {
           "w": 1765065600,
           "t": 4,
@@ -2043,9 +1991,61 @@
         },
         {
           "w": 1793491200,
-          "t": 2,
+          "t": 9,
           "d": [
             2,
+            7,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "w": 1794096000,
+          "t": 9,
+          "d": [
+            0,
+            4,
+            3,
+            0,
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "w": 1794700800,
+          "t": 11,
+          "d": [
+            1,
+            1,
+            1,
+            0,
+            2,
+            6,
+            0
+          ]
+        },
+        {
+          "w": 1795305600,
+          "t": 7,
+          "d": [
+            1,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "w": 1795910400,
+          "t": 1,
+          "d": [
+            1,
             0,
             0,
             0,
@@ -2061,58 +2061,6 @@
       "name": "gladys-gateway",
       "url": "https://github.com/GladysAssistant/gladys-gateway",
       "weeks": [
-        {
-          "w": 1762646400,
-          "t": 1,
-          "d": [
-            0,
-            0,
-            1,
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        {
-          "w": 1763251200,
-          "t": 1,
-          "d": [
-            0,
-            1,
-            0,
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        {
-          "w": 1763856000,
-          "t": 0,
-          "d": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0
-          ]
-        },
-        {
-          "w": 1764460800,
-          "t": 0,
-          "d": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0
-          ]
-        },
         {
           "w": 1765065600,
           "t": 0,
@@ -2726,6 +2674,58 @@
         },
         {
           "w": 1793491200,
+          "t": 3,
+          "d": [
+            0,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "w": 1794096000,
+          "t": 2,
+          "d": [
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "w": 1794700800,
+          "t": 2,
+          "d": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "w": 1795305600,
+          "t": 4,
+          "d": [
+            0,
+            2,
+            2,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "w": 1795910400,
           "t": 0,
           "d": [
             0,
@@ -2741,6 +2741,124 @@
     }
   ],
   "releases": [
+    {
+      "tag": "v5.3.6",
+      "name": "v5.3.6",
+      "url": "https://github.com/GladysAssistant/Gladys/releases/tag/v5.3.6",
+      "publishedAt": "2026-11-29T09:23:21Z",
+      "prerelease": false,
+      "changes": 8,
+      "authors": [
+        "cicoub13",
+        "Pierre-Gilles",
+        "smuteau"
+      ],
+      "highlights": [
+        "feat(zigbee2mqtt): follow pairing live in a pairing window (wizard, dashboard, Discover)",
+        "feat(zigbee2mqtt): protect the interface of Zigbee2mqtt with a password, given by the links of Gladys",
+        "Dashboard: edit a dashboard's content in place on a phone"
+      ]
+    },
+    {
+      "tag": "v5.3.5",
+      "name": "v5.3.5",
+      "url": "https://github.com/GladysAssistant/Gladys/releases/tag/v5.3.5",
+      "publishedAt": "2026-11-23T16:58:57Z",
+      "prerelease": false,
+      "changes": 12,
+      "authors": [
+        "Pierre-Gilles",
+        "smuteau",
+        "huangkongsheng"
+      ],
+      "highlights": [
+        "Invite admins to the 2026 community survey from the navigation rail",
+        "fix: keep energy cursor params out of device saves (#3422)",
+        "Dashboard: readable widgets on old and landscape wall tablets"
+      ]
+    },
+    {
+      "tag": "v5.3.4",
+      "name": "v5.3.4",
+      "url": "https://github.com/GladysAssistant/Gladys/releases/tag/v5.3.4",
+      "publishedAt": "2026-11-20T16:38:39Z",
+      "prerelease": false,
+      "changes": 39,
+      "authors": [
+        "vincentBesseau",
+        "cicoub13",
+        "Pierre-Gilles",
+        "smuteau",
+        "zagg",
+        "William-De71"
+      ],
+      "highlights": [
+        "feat(dashboard): allow forcing tablet mode via ?tablet_mode_house=<house_selector> URL param",
+        "feat(zigbee2mqtt): let Zigbee2mqtt generate the network settings of new installations",
+        "fix: show feature names for selected features in energy consumption widget editor (#3376)"
+      ]
+    },
+    {
+      "tag": "v5.3.3",
+      "name": "v5.3.3",
+      "url": "https://github.com/GladysAssistant/Gladys/releases/tag/v5.3.3",
+      "publishedAt": "2026-11-13T15:44:12Z",
+      "prerelease": false,
+      "changes": 27,
+      "authors": [
+        "cicoub13",
+        "Pierre-Gilles",
+        "huangkongsheng",
+        "William-De71",
+        "bertrandda"
+      ],
+      "highlights": [
+        "feat(zigbee2mqtt): tell why Zigbee2mqtt does not start, and what to do",
+        "feat(zigbee2mqtt): fall back on the ezsp driver when the dongle firmware is too old for ember",
+        "fix(matter): fall back on the default brightness bounds when a light does not expose MinLevel / MaxLevel"
+      ]
+    },
+    {
+      "tag": "v5.3.2",
+      "name": "v5.3.2",
+      "url": "https://github.com/GladysAssistant/Gladys/releases/tag/v5.3.2",
+      "publishedAt": "2026-11-06T16:16:49Z",
+      "prerelease": false,
+      "changes": 7,
+      "authors": [
+        "huangkongsheng",
+        "William-De71",
+        "Pierre-Gilles",
+        "cicoub13"
+      ],
+      "highlights": [
+        "fix(mqtt): ignore empty or null payloads on custom topics instead of storing 0",
+        "feat(device): flow-sensor category with the m³/h and m³/s units",
+        "Restart external integrations after a backup restored on a new machine"
+      ]
+    },
+    {
+      "tag": "v5.3.1",
+      "name": "v5.3.1",
+      "url": "https://github.com/GladysAssistant/Gladys/releases/tag/v5.3.1",
+      "publishedAt": "2026-11-02T15:52:45Z",
+      "prerelease": false,
+      "changes": 46,
+      "authors": [
+        "Pierre-Gilles",
+        "bertrandda",
+        "William-De71",
+        "Terdious",
+        "cicoub13",
+        "gboulvin",
+        "yu2971512385-ui"
+      ],
+      "highlights": [
+        "Explain clearly why a Gladys Plus user is not accepted by the instance",
+        "Mark native Nextcloud Talk deprecated",
+        "fix(caldav): refresh recurring events monthly so their occurrences ke…"
+      ]
+    },
     {
       "tag": "v5.3.0",
       "name": "v5.3.0",
@@ -2843,122 +2961,221 @@
         "Add maintainer governance: CODEOWNERS, MAINTAINERS.md and split release workflows",
         "Restrict user location and presence routes to the user themselves or an admin"
       ]
-    },
-    {
-      "tag": "v5.1.1",
-      "name": "v5.1.1",
-      "url": "https://github.com/GladysAssistant/Gladys/releases/tag/v5.1.1",
-      "publishedAt": "2026-09-22T06:25:12Z",
-      "prerelease": false,
-      "changes": 2,
-      "authors": [
-        "Pierre-Gilles",
-        "prohand"
-      ],
-      "highlights": [
-        "ci: replace removed cloudflare/pages-action with wrangler-action",
-        "fix(external-integration): make registerProxyService idempotent"
-      ]
-    },
-    {
-      "tag": "v5.1.0",
-      "name": "v5.1.0",
-      "url": "https://github.com/GladysAssistant/Gladys/releases/tag/v5.1.0",
-      "publishedAt": "2026-09-21T18:27:57Z",
-      "prerelease": false,
-      "changes": 24,
-      "authors": [
-        "Pierre-Gilles",
-        "William-De71",
-        "cicoub13"
-      ],
-      "highlights": [
-        "Publish each release to Gladys Plus from the release workflow",
-        "docs: recommend linking the forum topic or GitHub issue in pull requests",
-        "docs(api): publish the endpoints missing from the generated apidoc"
-      ]
-    },
-    {
-      "tag": "v5.0.4",
-      "name": "v5.0.4",
-      "url": "https://github.com/GladysAssistant/Gladys/releases/tag/v5.0.4",
-      "publishedAt": "2026-09-04T13:47:15Z",
-      "prerelease": false,
-      "changes": 21,
-      "authors": [
-        "Pierre-Gilles",
-        "sescandell",
-        "William-De71"
-      ],
-      "highlights": [
-        "fix(zigbee2mqtt): support the ConBee III and its 115200 baudrate",
-        "Add cursor: pointer to all switch-indicators",
-        "fix(dashboard): wrap long text values instead of overflowing the card"
-      ]
-    },
-    {
-      "tag": "v5.0.3",
-      "name": "v5.0.3",
-      "url": "https://github.com/GladysAssistant/Gladys/releases/tag/v5.0.3",
-      "publishedAt": "2026-08-30T12:37:52Z",
-      "prerelease": false,
-      "changes": 2,
-      "authors": [
-        "Pierre-Gilles"
-      ],
-      "highlights": [
-        "fix(dashboard): compact the shutter buttons into icons in narrow cards",
-        "fix(dashboard): round displayed sensor values without losing small-value meaning"
-      ]
-    },
-    {
-      "tag": "v5.0.2",
-      "name": "v5.0.2",
-      "url": "https://github.com/GladysAssistant/Gladys/releases/tag/v5.0.2",
-      "publishedAt": "2026-08-29T18:10:09Z",
-      "prerelease": false,
-      "changes": 5,
-      "authors": [
-        "Pierre-Gilles"
-      ],
-      "highlights": [
-        "fix(mqtt): subscribe to the custom topics of devices when connecting to the broker",
-        "fix(gateway): allow non-admin users to read the Gladys Plus status",
-        "fix(dashboard): stop truncating long MQTT device names in the devices widget"
-      ]
-    },
-    {
-      "tag": "v5.0.1",
-      "name": "v5.0.1",
-      "url": "https://github.com/GladysAssistant/Gladys/releases/tag/v5.0.1",
-      "publishedAt": "2026-08-28T13:15:18Z",
-      "prerelease": false,
-      "changes": 19,
-      "authors": [
-        "Pierre-Gilles"
-      ],
-      "highlights": [
-        "fix(front): paint the Horizon scene on a fixed layer to stop dashboard scroll lag",
-        "fix(front): keep the mobile dashboard overflow menu inside the screen",
-        "Gladys Plus: warn when the local instance is behind the hosted front"
-      ]
     }
   ],
-  "openPullRequestsCount": 43,
+  "openPullRequestsCount": 30,
   "openPullRequests": [
     {
-      "number": 3307,
-      "title": "feat(users): manage Gladys users and Gladys Plus remote access on one page",
-      "url": "https://github.com/GladysAssistant/Gladys/pull/3307",
-      "author": "Pierre-Gilles",
-      "avatar": "https://avatars.githubusercontent.com/u/7365207?v=4",
+      "number": 3414,
+      "title": "fix(chart): draw a value that does not move, such as a setpoint",
+      "url": "https://github.com/GladysAssistant/Gladys/pull/3414",
+      "author": "William-De71",
+      "avatar": "https://avatars.githubusercontent.com/u/11477113?v=4",
+      "labels": [
+        "type:fix",
+        "area:server",
+        "area:front",
+        "needs:human-review"
+      ],
+      "createdAt": "2026-11-19T20:49:35Z",
+      "updatedAt": "2026-11-30T13:56:09Z",
+      "mergedAt": null
+    },
+    {
+      "number": 3375,
+      "title": "External integration Discovery: \"Hide devices already added\" toggle",
+      "url": "https://github.com/GladysAssistant/Gladys/pull/3375",
+      "author": "gboulvin",
+      "avatar": "https://avatars.githubusercontent.com/u/78817935?v=4",
+      "labels": [
+        "type:feature",
+        "area:front"
+      ],
+      "createdAt": "2026-11-13T18:58:59Z",
+      "updatedAt": "2026-11-30T13:42:10Z",
+      "mergedAt": null
+    },
+    {
+      "number": 3350,
+      "title": "Update gh actions to latest",
+      "url": "https://github.com/GladysAssistant/Gladys/pull/3350",
+      "author": "vsantele",
+      "avatar": "https://avatars.githubusercontent.com/u/26800140?v=4",
+      "labels": [
+        "type:chore",
+        "area:infra",
+        "risk:high",
+        "needs:human-review"
+      ],
+      "createdAt": "2026-11-11T17:39:36Z",
+      "updatedAt": "2026-11-30T07:16:58Z",
+      "mergedAt": null
+    },
+    {
+      "number": 3243,
+      "title": "Add a thermal-energy-sensor category for heat delivered (heat pumps, heat meters)",
+      "url": "https://github.com/GladysAssistant/Gladys/pull/3243",
+      "author": "Terdious",
+      "avatar": "https://avatars.githubusercontent.com/u/35010958?v=4",
+      "labels": [
+        "type:feature",
+        "area:server",
+        "area:front",
+        "needs:human-review"
+      ],
+      "createdAt": "2026-10-19T17:41:09Z",
+      "updatedAt": "2026-11-30T04:21:49Z",
+      "mergedAt": null
+    },
+    {
+      "number": 3425,
+      "title": "feat(external-integration): let a widget chart name its device-bound series",
+      "url": "https://github.com/GladysAssistant/Gladys/pull/3425",
+      "author": "smuteau",
+      "avatar": "https://avatars.githubusercontent.com/u/16669437?v=4",
       "labels": [
         "type:feature",
         "area:server",
         "area:front"
       ],
-      "createdAt": "2026-11-02T08:05:42Z",
-      "updatedAt": "2026-11-02T09:11:25Z",
+      "createdAt": "2026-11-20T14:43:23Z",
+      "updatedAt": "2026-11-29T19:03:56Z",
+      "mergedAt": null
+    },
+    {
+      "number": 3455,
+      "title": "feat(energy-monitoring): show tariff tier labels in the user's language",
+      "url": "https://github.com/GladysAssistant/Gladys/pull/3455",
+      "author": "smuteau",
+      "avatar": "https://avatars.githubusercontent.com/u/16669437?v=4",
+      "labels": [
+        "type:feature",
+        "area:front"
+      ],
+      "createdAt": "2026-11-27T21:59:23Z",
+      "updatedAt": "2026-11-29T18:40:59Z",
+      "mergedAt": null
+    },
+    {
+      "number": 3394,
+      "title": "feat(thermostat): drive a pilot wire with two switches",
+      "url": "https://github.com/GladysAssistant/Gladys/pull/3394",
+      "author": "William-De71",
+      "avatar": "https://avatars.githubusercontent.com/u/11477113?v=4",
+      "labels": [
+        "area:server",
+        "area:front",
+        "area:integration",
+        "risk:high",
+        "needs:human-review"
+      ],
+      "createdAt": "2026-11-16T20:33:16Z",
+      "updatedAt": "2026-11-27T18:03:45Z",
+      "mergedAt": null
+    },
+    {
+      "number": 3449,
+      "title": "Matter: readable device names, a sheet per node, and an unavailable state",
+      "url": "https://github.com/GladysAssistant/Gladys/pull/3449",
+      "author": "bertrandda",
+      "avatar": "https://avatars.githubusercontent.com/u/18148265?v=4",
+      "labels": [
+        "type:feature",
+        "area:server",
+        "area:front",
+        "area:integration",
+        "needs:human-review"
+      ],
+      "createdAt": "2026-11-24T21:53:27Z",
+      "updatedAt": "2026-11-27T13:45:32Z",
+      "mergedAt": null
+    },
+    {
+      "number": 3326,
+      "title": "Add Matter Bridge service",
+      "url": "https://github.com/GladysAssistant/Gladys/pull/3326",
+      "author": "bertrandda",
+      "avatar": "https://avatars.githubusercontent.com/u/18148265?v=4",
+      "labels": [
+        "type:feature",
+        "area:server",
+        "area:front",
+        "area:integration",
+        "area:ai",
+        "area:infra",
+        "risk:high",
+        "needs:human-review",
+        "area:database"
+      ],
+      "createdAt": "2026-11-04T20:57:52Z",
+      "updatedAt": "2026-11-27T08:33:20Z",
+      "mergedAt": null
+    },
+    {
+      "number": 3340,
+      "title": "fix(zigbee2mqtt): give the ZLinky UMOY3 feature its own type",
+      "url": "https://github.com/GladysAssistant/Gladys/pull/3340",
+      "author": "huangkongsheng",
+      "avatar": "https://avatars.githubusercontent.com/u/59566679?v=4",
+      "labels": [
+        "type:fix",
+        "area:server",
+        "area:integration",
+        "area:database"
+      ],
+      "createdAt": "2026-11-08T11:09:12Z",
+      "updatedAt": "2026-11-26T16:34:16Z",
+      "mergedAt": null
+    },
+    {
+      "number": 3445,
+      "title": "[WIP] Matter: real thermostat setpoint ranges, Off mode, translated settings page",
+      "url": "https://github.com/GladysAssistant/Gladys/pull/3445",
+      "author": "bertrandda",
+      "avatar": "https://avatars.githubusercontent.com/u/18148265?v=4",
+      "labels": [
+        "type:feature",
+        "area:front",
+        "area:integration",
+        "needs:human-review"
+      ],
+      "createdAt": "2026-11-23T21:50:56Z",
+      "updatedAt": "2026-11-24T21:54:45Z",
+      "mergedAt": null
+    },
+    {
+      "number": 3295,
+      "title": "feat(thermostat): lower the heating while presence sensors see nobody",
+      "url": "https://github.com/GladysAssistant/Gladys/pull/3295",
+      "author": "William-De71",
+      "avatar": "https://avatars.githubusercontent.com/u/11477113?v=4",
+      "labels": [
+        "type:feature",
+        "area:server",
+        "area:front",
+        "area:integration",
+        "risk:high",
+        "needs:human-review",
+        "needs:cursor-review"
+      ],
+      "createdAt": "2026-10-30T17:55:41Z",
+      "updatedAt": "2026-11-23T20:25:06Z",
+      "mergedAt": null
+    },
+    {
+      "number": 3319,
+      "title": "Tell the user when Gladys is still starting its integrations",
+      "url": "https://github.com/GladysAssistant/Gladys/pull/3319",
+      "author": "Pierre-Gilles",
+      "avatar": "https://avatars.githubusercontent.com/u/7365207?v=4",
+      "labels": [
+        "type:feature",
+        "area:server",
+        "area:front",
+        "area:integration"
+      ],
+      "createdAt": "2026-11-02T18:09:37Z",
+      "updatedAt": "2026-11-23T18:11:42Z",
       "mergedAt": null
     },
     {
@@ -2974,395 +3191,213 @@
         "area:integration",
         "risk:high",
         "needs:human-review",
-        "area:database"
+        "area:database",
+        "needs:cursor-review"
       ],
       "createdAt": "2026-10-30T17:55:39Z",
-      "updatedAt": "2026-11-01T21:32:12Z",
+      "updatedAt": "2026-11-23T10:35:07Z",
       "mergedAt": null
     },
     {
-      "number": 3304,
-      "title": "fix(date): render real microseconds in formatDateInUTC instead of duplicated milliseconds",
-      "url": "https://github.com/GladysAssistant/Gladys/pull/3304",
-      "author": "huangkongsheng",
-      "avatar": "https://avatars.githubusercontent.com/u/59566679?v=4",
-      "labels": [
-        "type:fix",
-        "area:server"
-      ],
-      "createdAt": "2026-11-01T01:47:54Z",
-      "updatedAt": "2026-11-01T03:09:03Z",
-      "mergedAt": null
-    },
-    {
-      "number": 3305,
-      "title": "fix(device): make isNumeric accept numeric strings as documented",
-      "url": "https://github.com/GladysAssistant/Gladys/pull/3305",
-      "author": "huangkongsheng",
-      "avatar": "https://avatars.githubusercontent.com/u/59566679?v=4",
-      "labels": [
-        "type:fix",
-        "area:server"
-      ],
-      "createdAt": "2026-11-01T01:51:35Z",
-      "updatedAt": "2026-11-01T03:07:44Z",
-      "mergedAt": null
-    },
-    {
-      "number": 3303,
-      "title": "fix(openAIQuota): use total days in formatResetDuration so months are not dropped",
-      "url": "https://github.com/GladysAssistant/Gladys/pull/3303",
-      "author": "huangkongsheng",
-      "avatar": "https://avatars.githubusercontent.com/u/59566679?v=4",
-      "labels": [
-        "type:fix",
-        "area:server"
-      ],
-      "createdAt": "2026-11-01T01:45:26Z",
-      "updatedAt": "2026-11-01T03:07:31Z",
-      "mergedAt": null
-    },
-    {
-      "number": 3302,
-      "title": "fix(units): scale achromatic hslToRgb output to 0-255 like the chromatic path",
-      "url": "https://github.com/GladysAssistant/Gladys/pull/3302",
-      "author": "huangkongsheng",
-      "avatar": "https://avatars.githubusercontent.com/u/59566679?v=4",
-      "labels": [
-        "type:fix",
-        "area:server"
-      ],
-      "createdAt": "2026-11-01T01:43:04Z",
-      "updatedAt": "2026-11-01T03:07:23Z",
-      "mergedAt": null
-    },
-    {
-      "number": 3300,
-      "title": "fix(thermostat): keep the gauge's flame in place on Safari",
-      "url": "https://github.com/GladysAssistant/Gladys/pull/3300",
-      "author": "William-De71",
-      "avatar": "https://avatars.githubusercontent.com/u/11477113?v=4",
-      "labels": [
-        "type:fix",
-        "area:front"
-      ],
-      "createdAt": "2026-10-31T13:10:43Z",
-      "updatedAt": "2026-10-31T23:01:11Z",
-      "mergedAt": null
-    },
-    {
-      "number": 3299,
-      "title": "fix(front): correct 18 stale offsets in the timezone picker",
-      "url": "https://github.com/GladysAssistant/Gladys/pull/3299",
-      "author": "yu2971512385-ui",
-      "avatar": "https://avatars.githubusercontent.com/u/287936273?v=4",
-      "labels": [
-        "type:fix",
-        "area:front"
-      ],
-      "createdAt": "2026-10-31T06:35:27Z",
-      "updatedAt": "2026-10-31T18:08:52Z",
-      "mergedAt": null
-    },
-    {
-      "number": 3301,
-      "title": "fix(maps): keep the user's zoom and pan when the map updates",
-      "url": "https://github.com/GladysAssistant/Gladys/pull/3301",
-      "author": "cicoub13",
-      "avatar": "https://avatars.githubusercontent.com/u/1773153?v=4",
-      "labels": [
-        "type:fix",
-        "area:front"
-      ],
-      "createdAt": "2026-10-31T13:47:25Z",
-      "updatedAt": "2026-10-31T14:17:28Z",
-      "mergedAt": null
-    },
-    {
-      "number": 3296,
-      "title": "fix(matter): create the OnOff cluster of lights as a light on/off",
-      "url": "https://github.com/GladysAssistant/Gladys/pull/3296",
-      "author": "William-De71",
-      "avatar": "https://avatars.githubusercontent.com/u/11477113?v=4",
-      "labels": [
-        "type:fix",
-        "area:server",
-        "area:integration",
-        "area:database"
-      ],
-      "createdAt": "2026-10-31T00:23:16Z",
-      "updatedAt": "2026-10-31T13:24:34Z",
-      "mergedAt": null
-    },
-    {
-      "number": 3297,
-      "title": "feat(device): flow-sensor category with the m³/h and m³/s units",
-      "url": "https://github.com/GladysAssistant/Gladys/pull/3297",
-      "author": "William-De71",
-      "avatar": "https://avatars.githubusercontent.com/u/11477113?v=4",
+      "number": 3217,
+      "title": "feat(external-integration): visible_if conditional fields in the manifest forms",
+      "url": "https://github.com/GladysAssistant/Gladys/pull/3217",
+      "author": "gboulvin",
+      "avatar": "https://avatars.githubusercontent.com/u/78817935?v=4",
       "labels": [
         "type:feature",
         "area:server",
         "area:front",
-        "area:integration",
         "needs:human-review"
       ],
-      "createdAt": "2026-10-31T00:41:34Z",
-      "updatedAt": "2026-10-31T09:12:14Z",
-      "mergedAt": null
-    },
-    {
-      "number": 3295,
-      "title": "feat(thermostat): lower the heating while presence sensors see nobody",
-      "url": "https://github.com/GladysAssistant/Gladys/pull/3295",
-      "author": "William-De71",
-      "avatar": "https://avatars.githubusercontent.com/u/11477113?v=4",
-      "labels": [
-        "type:feature",
-        "area:server",
-        "area:front",
-        "area:integration",
-        "risk:high",
-        "needs:human-review"
-      ],
-      "createdAt": "2026-10-30T17:55:41Z",
-      "updatedAt": "2026-10-31T09:05:03Z",
-      "mergedAt": null
-    },
-    {
-      "number": 2708,
-      "title": "Scenes: expose trigger device info as variables in actions",
-      "url": "https://github.com/GladysAssistant/Gladys/pull/2708",
-      "author": "Pierre-Gilles",
-      "avatar": "https://avatars.githubusercontent.com/u/7365207?v=4",
-      "labels": [
-        "stale",
-        "type:feature",
-        "area:server",
-        "area:front"
-      ],
-      "createdAt": "2026-07-23T19:14:04Z",
-      "updatedAt": "2026-10-31T08:32:03Z",
-      "mergedAt": null
-    },
-    {
-      "number": 2910,
-      "title": "Binary sensors: display the date of the last state change on the dashboard",
-      "url": "https://github.com/GladysAssistant/Gladys/pull/2910",
-      "author": "Pierre-Gilles",
-      "avatar": "https://avatars.githubusercontent.com/u/7365207?v=4",
-      "labels": [
-        "stale",
-        "type:feature",
-        "area:server",
-        "area:front",
-        "needs:human-review",
-        "area:database",
-        "claude:autofix-exhausted"
-      ],
-      "createdAt": "2026-08-16T02:32:27Z",
-      "updatedAt": "2026-10-31T08:31:49Z",
-      "mergedAt": null
-    },
-    {
-      "number": 2929,
-      "title": "Devices page: show the dashboards and scenes using each device",
-      "url": "https://github.com/GladysAssistant/Gladys/pull/2929",
-      "author": "Pierre-Gilles",
-      "avatar": "https://avatars.githubusercontent.com/u/7365207?v=4",
-      "labels": [
-        "stale",
-        "type:feature",
-        "area:server",
-        "area:front",
-        "claude:autofix-exhausted"
-      ],
-      "createdAt": "2026-08-17T02:54:45Z",
-      "updatedAt": "2026-10-31T08:31:05Z",
+      "createdAt": "2026-10-16T19:48:18Z",
+      "updatedAt": "2026-11-06T18:42:30Z",
       "mergedAt": null
     }
   ],
   "mergedPullRequests": [
     {
-      "number": 3306,
-      "title": "Link the 2FA troubleshooting guide from the Gladys Plus login form",
-      "url": "https://github.com/GladysAssistant/Gladys/pull/3306",
-      "author": "Pierre-Gilles",
-      "avatar": "https://avatars.githubusercontent.com/u/7365207?v=4",
-      "labels": [
-        "type:feature",
-        "area:front"
-      ],
-      "createdAt": "2026-11-01T10:32:07Z",
-      "updatedAt": "2026-11-01T10:46:46Z",
-      "mergedAt": "2026-11-01T10:46:40Z"
-    },
-    {
-      "number": 3256,
-      "title": "feat(tasmota): device migration to the external integration, deprecation banner",
-      "url": "https://github.com/GladysAssistant/Gladys/pull/3256",
-      "author": "gboulvin",
-      "avatar": "https://avatars.githubusercontent.com/u/78817935?v=4",
-      "labels": [
-        "type:feature",
-        "area:front",
-        "needs:human-review"
-      ],
-      "createdAt": "2026-10-22T23:06:13Z",
-      "updatedAt": "2026-10-30T10:59:05Z",
-      "mergedAt": "2026-10-30T10:59:05Z"
-    },
-    {
-      "number": 3258,
-      "title": "feat(thermostat): add an \"All day\" option to schedule ranges",
-      "url": "https://github.com/GladysAssistant/Gladys/pull/3258",
-      "author": "William-De71",
-      "avatar": "https://avatars.githubusercontent.com/u/11477113?v=4",
-      "labels": [
-        "type:feature",
-        "area:server",
-        "area:front"
-      ],
-      "createdAt": "2026-10-23T07:22:56Z",
-      "updatedAt": "2026-10-30T10:47:27Z",
-      "mergedAt": "2026-10-30T10:47:27Z"
-    },
-    {
-      "number": 3286,
-      "title": "fix(music-box): fill the slider to the end of its track",
-      "url": "https://github.com/GladysAssistant/Gladys/pull/3286",
-      "author": "William-De71",
-      "avatar": "https://avatars.githubusercontent.com/u/11477113?v=4",
-      "labels": [
-        "type:fix",
-        "area:front"
-      ],
-      "createdAt": "2026-10-27T19:55:50Z",
-      "updatedAt": "2026-10-30T10:19:56Z",
-      "mergedAt": "2026-10-30T10:19:55Z"
-    },
-    {
-      "number": 3281,
-      "title": "fix(scene): keep the scene editor footer on one line on mobile",
-      "url": "https://github.com/GladysAssistant/Gladys/pull/3281",
-      "author": "cicoub13",
-      "avatar": "https://avatars.githubusercontent.com/u/1773153?v=4",
-      "labels": [
-        "type:fix",
-        "area:front"
-      ],
-      "createdAt": "2026-10-26T18:14:14Z",
-      "updatedAt": "2026-10-30T10:19:05Z",
-      "mergedAt": "2026-10-30T10:19:05Z"
-    },
-    {
-      "number": 3282,
-      "title": "fix(zigbee2mqtt): support Hue Tap Dial switch (RDM002) button actions",
-      "url": "https://github.com/GladysAssistant/Gladys/pull/3282",
-      "author": "cicoub13",
-      "avatar": "https://avatars.githubusercontent.com/u/1773153?v=4",
-      "labels": [
-        "type:fix",
-        "area:integration"
-      ],
-      "createdAt": "2026-10-26T21:28:48Z",
-      "updatedAt": "2026-10-30T10:18:24Z",
-      "mergedAt": "2026-10-30T10:18:24Z"
-    },
-    {
-      "number": 3288,
-      "title": "Zigbee2mqtt: allow updating devices missing their energy consumption/cost features",
-      "url": "https://github.com/GladysAssistant/Gladys/pull/3288",
-      "author": "cicoub13",
-      "avatar": "https://avatars.githubusercontent.com/u/1773153?v=4",
-      "labels": [
-        "type:fix",
-        "area:integration"
-      ],
-      "createdAt": "2026-10-28T21:03:13Z",
-      "updatedAt": "2026-10-30T08:48:25Z",
-      "mergedAt": "2026-10-30T08:48:23Z"
-    },
-    {
-      "number": 3287,
-      "title": "feat(gateway): let Gladys Plus users replace their two-factor app themselves",
-      "url": "https://github.com/GladysAssistant/Gladys/pull/3287",
-      "author": "Pierre-Gilles",
-      "avatar": "https://avatars.githubusercontent.com/u/7365207?v=4",
-      "labels": [
-        "type:feature",
-        "area:front",
-        "risk:high"
-      ],
-      "createdAt": "2026-10-28T15:51:15Z",
-      "updatedAt": "2026-10-29T17:11:22Z",
-      "mergedAt": "2026-10-29T17:11:19Z"
-    },
-    {
-      "number": 3289,
-      "title": "Normalize the emails stored before 5.3 so their users can log in again",
-      "url": "https://github.com/GladysAssistant/Gladys/pull/3289",
-      "author": "Pierre-Gilles",
-      "avatar": "https://avatars.githubusercontent.com/u/7365207?v=4",
+      "number": 3443,
+      "title": "fix(dashboard): refuse an announcement on a text feature, give the focus back on touch",
+      "url": "https://github.com/GladysAssistant/Gladys/pull/3443",
+      "author": "smuteau",
+      "avatar": "https://avatars.githubusercontent.com/u/16669437?v=4",
       "labels": [
         "type:fix",
         "area:server",
-        "area:database"
+        "area:front"
       ],
-      "createdAt": "2026-10-29T10:04:39Z",
-      "updatedAt": "2026-10-29T17:10:43Z",
-      "mergedAt": "2026-10-29T17:10:40Z"
+      "createdAt": "2026-11-23T17:19:49Z",
+      "updatedAt": "2026-11-30T13:55:46Z",
+      "mergedAt": "2026-11-30T13:55:46Z"
     },
     {
-      "number": 3290,
-      "title": "Send the password reset text and link in a single message",
-      "url": "https://github.com/GladysAssistant/Gladys/pull/3290",
-      "author": "Pierre-Gilles",
-      "avatar": "https://avatars.githubusercontent.com/u/7365207?v=4",
-      "labels": [
-        "type:fix",
-        "area:server"
-      ],
-      "createdAt": "2026-10-29T10:09:04Z",
-      "updatedAt": "2026-10-29T17:10:07Z",
-      "mergedAt": "2026-10-29T17:10:04Z"
-    },
-    {
-      "number": 3280,
-      "title": "Fix the flaky Cypress \"update all\" spec: serve the front build without keep-alive",
-      "url": "https://github.com/GladysAssistant/Gladys/pull/3280",
+      "number": 3454,
+      "title": "Scene editor: say in the variable help texts that the trigger also provides variables",
+      "url": "https://github.com/GladysAssistant/Gladys/pull/3454",
       "author": "Pierre-Gilles",
       "avatar": "https://avatars.githubusercontent.com/u/7365207?v=4",
       "labels": [
         "type:chore",
         "area:front"
       ],
-      "createdAt": "2026-10-26T18:00:35Z",
-      "updatedAt": "2026-10-29T16:21:33Z",
-      "mergedAt": "2026-10-29T16:21:30Z"
+      "createdAt": "2026-11-27T18:30:17Z",
+      "updatedAt": "2026-11-30T12:44:43Z",
+      "mergedAt": "2026-11-30T12:44:40Z"
     },
     {
-      "number": 3225,
-      "title": "feat(thermostat): animate the gauge towards a new setpoint",
-      "url": "https://github.com/GladysAssistant/Gladys/pull/3225",
-      "author": "William-De71",
-      "avatar": "https://avatars.githubusercontent.com/u/11477113?v=4",
+      "number": 3457,
+      "title": "fix: unhighlight a scene step when its action aborts the scene (#3456)",
+      "url": "https://github.com/GladysAssistant/Gladys/pull/3457",
+      "author": "Pierre-Gilles",
+      "avatar": "https://avatars.githubusercontent.com/u/7365207?v=4",
+      "labels": [
+        "type:fix",
+        "area:server",
+        "area:front"
+      ],
+      "createdAt": "2026-11-28T01:18:44Z",
+      "updatedAt": "2026-11-30T11:07:37Z",
+      "mergedAt": "2026-11-30T11:07:34Z"
+    },
+    {
+      "number": 3453,
+      "title": "Scenes: tell the actions which device fired a device state trigger",
+      "url": "https://github.com/GladysAssistant/Gladys/pull/3453",
+      "author": "Pierre-Gilles",
+      "avatar": "https://avatars.githubusercontent.com/u/7365207?v=4",
+      "labels": [
+        "type:feature",
+        "area:server",
+        "area:front",
+        "area:integration"
+      ],
+      "createdAt": "2026-11-27T18:03:08Z",
+      "updatedAt": "2026-11-30T11:03:56Z",
+      "mergedAt": "2026-11-30T11:03:53Z"
+    },
+    {
+      "number": 3463,
+      "title": "fix(backup): restore the DuckDB states straight from the Parquet file",
+      "url": "https://github.com/GladysAssistant/Gladys/pull/3463",
+      "author": "Pierre-Gilles",
+      "avatar": "https://avatars.githubusercontent.com/u/7365207?v=4",
+      "labels": [
+        "type:fix",
+        "area:server",
+        "area:database"
+      ],
+      "createdAt": "2026-11-30T09:02:18Z",
+      "updatedAt": "2026-11-30T10:23:21Z",
+      "mergedAt": "2026-11-30T10:23:19Z"
+    },
+    {
+      "number": 3452,
+      "title": "Dashboard: enlarge a chart widget to read it closely",
+      "url": "https://github.com/GladysAssistant/Gladys/pull/3452",
+      "author": "Pierre-Gilles",
+      "avatar": "https://avatars.githubusercontent.com/u/7365207?v=4",
       "labels": [
         "type:feature",
         "area:front"
       ],
-      "createdAt": "2026-10-18T00:12:19Z",
-      "updatedAt": "2026-10-29T23:25:47Z",
-      "mergedAt": "2026-10-29T15:15:53Z"
+      "createdAt": "2026-11-27T17:23:19Z",
+      "updatedAt": "2026-11-30T10:19:04Z",
+      "mergedAt": "2026-11-30T10:19:02Z"
+    },
+    {
+      "number": 3462,
+      "title": "fix: use static weather icons to stop constant browser repaints (#3461)",
+      "url": "https://github.com/GladysAssistant/Gladys/pull/3462",
+      "author": "Pierre-Gilles",
+      "avatar": "https://avatars.githubusercontent.com/u/7365207?v=4",
+      "labels": [
+        "type:fix",
+        "area:front"
+      ],
+      "createdAt": "2026-11-30T01:16:02Z",
+      "updatedAt": "2026-11-30T09:11:29Z",
+      "mergedAt": "2026-11-30T09:11:26Z"
+    },
+    {
+      "number": 3460,
+      "title": "5.3.6",
+      "url": "https://github.com/GladysAssistant/Gladys/pull/3460",
+      "author": "cicoub13",
+      "avatar": "https://avatars.githubusercontent.com/u/1773153?v=4",
+      "labels": [
+        "type:chore"
+      ],
+      "createdAt": "2026-11-29T08:17:05Z",
+      "updatedAt": "2026-11-29T09:03:27Z",
+      "mergedAt": "2026-11-29T09:03:25Z"
+    },
+    {
+      "number": 3458,
+      "title": "fix(zigbee2mqtt): set the baudrate and flow control of the Home Assistant Connect ZBT-2",
+      "url": "https://github.com/GladysAssistant/Gladys/pull/3458",
+      "author": "cicoub13",
+      "avatar": "https://avatars.githubusercontent.com/u/1773153?v=4",
+      "labels": [
+        "type:fix",
+        "area:integration"
+      ],
+      "createdAt": "2026-11-28T14:40:14Z",
+      "updatedAt": "2026-11-29T07:41:31Z",
+      "mergedAt": "2026-11-29T07:41:30Z"
+    },
+    {
+      "number": 3444,
+      "title": "fix(mcp): take a fresh picture for the AI chat camera tool",
+      "url": "https://github.com/GladysAssistant/Gladys/pull/3444",
+      "author": "smuteau",
+      "avatar": "https://avatars.githubusercontent.com/u/16669437?v=4",
+      "labels": [
+        "type:fix",
+        "area:server",
+        "area:integration"
+      ],
+      "createdAt": "2026-11-23T19:38:41Z",
+      "updatedAt": "2026-11-28T14:10:44Z",
+      "mergedAt": "2026-11-28T12:39:23Z"
+    },
+    {
+      "number": 3451,
+      "title": "feat(zigbee2mqtt): show the devices Zigbee2mqtt does not support, add them with generic features, and report them",
+      "url": "https://github.com/GladysAssistant/Gladys/pull/3451",
+      "author": "cicoub13",
+      "avatar": "https://avatars.githubusercontent.com/u/1773153?v=4",
+      "labels": [
+        "type:feature",
+        "area:front",
+        "area:integration",
+        "needs:human-review"
+      ],
+      "createdAt": "2026-11-27T14:15:41Z",
+      "updatedAt": "2026-11-28T12:20:35Z",
+      "mergedAt": "2026-11-28T12:20:35Z"
+    },
+    {
+      "number": 3446,
+      "title": "fix: keep the native select of mode widgets stable on device events (#3438)",
+      "url": "https://github.com/GladysAssistant/Gladys/pull/3446",
+      "author": "Pierre-Gilles",
+      "avatar": "https://avatars.githubusercontent.com/u/7365207?v=4",
+      "labels": [
+        "area:front"
+      ],
+      "createdAt": "2026-11-24T01:40:48Z",
+      "updatedAt": "2026-11-27T14:49:58Z",
+      "mergedAt": "2026-11-27T14:49:56Z"
     }
   ],
-  "contributorsCount": 59,
+  "contributorsCount": 61,
   "contributors": [
     {
       "login": "Pierre-Gilles",
       "avatar": "https://avatars.githubusercontent.com/u/7365207?v=4",
       "url": "https://github.com/Pierre-Gilles",
-      "contributions": 2640
+      "contributions": 2714
     },
     {
       "login": "atrovato",
@@ -3374,7 +3409,7 @@
       "login": "cicoub13",
       "avatar": "https://avatars.githubusercontent.com/u/1773153?v=4",
       "url": "https://github.com/cicoub13",
-      "contributions": 80
+      "contributions": 97
     },
     {
       "login": "VonOx",
@@ -3383,16 +3418,16 @@
       "contributions": 67
     },
     {
-      "login": "bertrandda",
-      "avatar": "https://avatars.githubusercontent.com/u/18148265?v=4",
-      "url": "https://github.com/bertrandda",
-      "contributions": 59
-    },
-    {
       "login": "William-De71",
       "avatar": "https://avatars.githubusercontent.com/u/11477113?v=4",
       "url": "https://github.com/William-De71",
-      "contributions": 59
+      "contributions": 66
+    },
+    {
+      "login": "bertrandda",
+      "avatar": "https://avatars.githubusercontent.com/u/18148265?v=4",
+      "url": "https://github.com/bertrandda",
+      "contributions": 60
     },
     {
       "login": "Terdious",
@@ -3436,7 +3471,7 @@
       "id": 10310,
       "title": "Supprimer l'option de migration DuckDB après migration",
       "url": "https://community.gladysassistant.com/t/supprimer-loption-de-migration-duckdb-apres-migration/10310",
-      "views": 84,
+      "views": 97,
       "replies": 3,
       "likes": 6,
       "createdAt": "2026-06-29T18:32:22.549Z",
@@ -3444,14 +3479,14 @@
       "author": "mutmut",
       "delivered": true,
       "tags": [
-        "demande-core"
+        "feature-core"
       ]
     },
     {
       "id": 9447,
       "title": "[Scène] Supprimer bloc 1 si vide",
       "url": "https://community.gladysassistant.com/t/scene-supprimer-bloc-1-si-vide/9447",
-      "views": 141,
+      "views": 155,
       "replies": 8,
       "likes": 2,
       "createdAt": "2025-03-22T08:44:29.764Z",
@@ -3464,7 +3499,7 @@
       "id": 10576,
       "title": "Intégrations - Diminuer le bandeau bleu sur mobile",
       "url": "https://community.gladysassistant.com/t/integrations-diminuer-le-bandeau-bleu-sur-mobile/10576",
-      "views": 40,
+      "views": 47,
       "replies": 0,
       "likes": 0,
       "createdAt": "2026-08-15T14:49:19.631Z",
@@ -3477,7 +3512,7 @@
       "id": 10574,
       "title": "Intégration externe - Avoir le numéro de la nouvelle version",
       "url": "https://community.gladysassistant.com/t/integration-externe-avoir-le-numero-de-la-nouvelle-version/10574",
-      "views": 42,
+      "views": 51,
       "replies": 0,
       "likes": 0,
       "createdAt": "2026-08-15T14:40:00.015Z",
@@ -3490,7 +3525,7 @@
       "id": 10517,
       "title": "IA : pouvoir demander la météo dans le chat",
       "url": "https://community.gladysassistant.com/t/ia-pouvoir-demander-la-meteo-dans-le-chat/10517",
-      "views": 77,
+      "views": 88,
       "replies": 3,
       "likes": 4,
       "createdAt": "2026-08-10T12:54:21.590Z",
@@ -3503,7 +3538,7 @@
       "id": 9505,
       "title": "[Scènes] Pouvoir créer une variable 'ponctuelle'",
       "url": "https://community.gladysassistant.com/t/scenes-pouvoir-creer-une-variable-ponctuelle/9505",
-      "views": 180,
+      "views": 194,
       "replies": 7,
       "likes": 10,
       "createdAt": "2025-05-11T20:15:11.640Z",
@@ -3511,14 +3546,14 @@
       "author": "StephaneB",
       "delivered": true,
       "tags": [
-        "demande-core"
+        "feature-core"
       ]
     },
     {
       "id": 10544,
       "title": "Matter : serrures et détecteurs de fuites",
       "url": "https://community.gladysassistant.com/t/matter-serrures-et-detecteurs-de-fuites/10544",
-      "views": 47,
+      "views": 55,
       "replies": 0,
       "likes": 0,
       "createdAt": "2026-08-13T17:52:27.005Z",
@@ -3531,7 +3566,7 @@
       "id": 10521,
       "title": "Intégration externe : Le suivi de l'énergie devrait être géré automatiquement comme pour Zigbee2mqtt",
       "url": "https://community.gladysassistant.com/t/integration-externe-le-suivi-de-lenergie-devrait-etre-gere-automatiquement-comme-pour-zigbee2mqtt/10521",
-      "views": 89,
+      "views": 112,
       "replies": 6,
       "likes": 1,
       "createdAt": "2026-08-10T17:34:51.108Z",
@@ -3544,7 +3579,7 @@
       "id": 10514,
       "title": "Intégrations externes : pouvoir voir quelles intégrations tournent sur l'instance",
       "url": "https://community.gladysassistant.com/t/integrations-externes-pouvoir-voir-quelles-integrations-tournent-sur-linstance/10514",
-      "views": 39,
+      "views": 46,
       "replies": 0,
       "likes": 0,
       "createdAt": "2026-08-10T09:25:26.385Z",
@@ -3557,7 +3592,7 @@
       "id": 10461,
       "title": "Afficher les intégrations à mettre à jour",
       "url": "https://community.gladysassistant.com/t/afficher-les-integrations-a-mettre-a-jour/10461",
-      "views": 89,
+      "views": 102,
       "replies": 4,
       "likes": 2,
       "createdAt": "2026-08-05T22:26:53.473Z",
@@ -3565,14 +3600,14 @@
       "author": "prohand",
       "delivered": true,
       "tags": [
-        "demande-core"
+        "feature-core"
       ]
     },
     {
       "id": 10477,
       "title": "Intégrations externes : placeholders résolus par le front dans les textes du manifeste ({{gladys_host}}, {{port:xxx}})",
       "url": "https://community.gladysassistant.com/t/integrations-externes-placeholders-resolus-par-le-front-dans-les-textes-du-manifeste-gladys-host-port-xxx/10477",
-      "views": 44,
+      "views": 56,
       "replies": 1,
       "likes": 2,
       "createdAt": "2026-08-07T08:10:20.236Z",
@@ -3580,14 +3615,14 @@
       "author": "pierre-gilles",
       "delivered": true,
       "tags": [
-        "demande-core"
+        "feature-core"
       ]
     },
     {
       "id": 10476,
       "title": "Intégrations externes : permettre de masquer le lien \"Open\" d'un port publié",
       "url": "https://community.gladysassistant.com/t/integrations-externes-permettre-de-masquer-le-lien-open-dun-port-publie/10476",
-      "views": 46,
+      "views": 55,
       "replies": 1,
       "likes": 2,
       "createdAt": "2026-08-07T08:09:52.007Z",
@@ -3595,14 +3630,14 @@
       "author": "pierre-gilles",
       "delivered": true,
       "tags": [
-        "demande-core"
+        "feature-core"
       ]
     },
     {
       "id": 10392,
       "title": "Décaler le jour de départ du suivi de l'énergie",
       "url": "https://community.gladysassistant.com/t/decaler-le-jour-de-depart-du-suivi-de-lenergie/10392",
-      "views": 69,
+      "views": 84,
       "replies": 3,
       "likes": 2,
       "createdAt": "2026-07-29T08:21:28.972Z",
@@ -3610,14 +3645,14 @@
       "author": "Jluc",
       "delivered": true,
       "tags": [
-        "demande-core"
+        "feature-core"
       ]
     },
     {
       "id": 10095,
       "title": "Gestion du capteur de fuite d’eau Ikea dans l’intégration Matter",
       "url": "https://community.gladysassistant.com/t/gestion-du-capteur-de-fuite-d-eau-ikea-dans-l-integration-matter/10095",
-      "views": 49,
+      "views": 56,
       "replies": 0,
       "likes": 0,
       "createdAt": "2026-03-05T08:32:58.541Z",
@@ -3625,14 +3660,14 @@
       "author": "jcmoriaud",
       "delivered": true,
       "tags": [
-        "demande-core"
+        "feature-core"
       ]
     },
     {
       "id": 9925,
       "title": "Amélioration de déclencheur : changement d'état d'appareil avec ... TOUT ou RIEN",
       "url": "https://community.gladysassistant.com/t/amelioration-de-declencheur-changement-detat-dappareil-avec-tout-ou-rien/9925",
-      "views": 98,
+      "views": 106,
       "replies": 2,
       "likes": 0,
       "createdAt": "2026-01-18T19:29:00.817Z",
@@ -3640,14 +3675,14 @@
       "author": "mutmut",
       "delivered": true,
       "tags": [
-        "demande-core"
+        "feature-core"
       ]
     },
     {
       "id": 9829,
       "title": "Tableau de bord : L'identifiant unique devrait contenir une partie aléatoire comme les scènes",
       "url": "https://community.gladysassistant.com/t/tableau-de-bord-lidentifiant-unique-devrait-contenir-une-partie-aleatoire-comme-les-scenes/9829",
-      "views": 51,
+      "views": 71,
       "replies": 0,
       "likes": 0,
       "createdAt": "2025-11-20T15:15:07.100Z",
@@ -3655,19 +3690,19 @@
       "author": "pierre-gilles",
       "delivered": true,
       "tags": [
-        "demande-core"
+        "feature-core"
       ]
     }
   ],
   "snapshotVersion": 2,
   "etags": {
-    "https://api.github.com/repos/GladysAssistant/Gladys": "W/\"372c909400b1c2f5cabb58a8b8e6e2616742144f8de1e566c4915a8b8a87461e\"",
-    "https://api.github.com/repos/GladysAssistant/gladys-gateway/stats/commit_activity": "W/\"a1ad3b2cf565b5e57b29cc50651a0ee7e55f86d4dddb2ff3028ebe77de53b96a\"",
-    "https://api.github.com/repos/GladysAssistant/Gladys/contributors?per_page=100": "W/\"e6b1bd3bd1bfa09b1e048263dd2ce51446748a74a141864798fd237c75906e45\"",
-    "https://api.github.com/repos/GladysAssistant/Gladys/pulls?state=closed&per_page=100&sort=updated&direction=desc": "W/\"77586acfaf658d743213b7403f4e80a60d63d1b7e2834e177ea4bfdf148552f6\"",
-    "https://api.github.com/repos/GladysAssistant/Gladys/pulls?state=open&per_page=100&sort=updated&direction=desc": "W/\"ba6f60276ef9858315bd89a5155276bb700a5406f68595d27ca04e3494ccde99\"",
-    "https://api.github.com/repos/GladysAssistant/Gladys/releases?per_page=30": "W/\"46fc9479d770ef0ef2510e986776d93887fc9e30a1cff0b85596765e588019f7\"",
-    "https://api.github.com/repos/GladysAssistant/Gladys/stats/commit_activity": "W/\"0b48d96f9412bf396456c98ffde9810d321afb1a9622b3032bcca94ecc8f5e6e\"",
-    "https://api.github.com/repos/GladysAssistant/v4-website/stats/commit_activity": "W/\"0228d8c2710483bf1cb9192e7fb1e42eb0b75e0e1c79a20dff04e280cae53408\""
+    "https://api.github.com/repos/GladysAssistant/Gladys": "W/\"22721e51cafb614d0e5a51b7003bab6a01cc1ca79c34a03be6f8c8721b30f5dc\"",
+    "https://api.github.com/repos/GladysAssistant/gladys-gateway/stats/commit_activity": "W/\"3917504445431a5d3c83b6be01b7691e5e2aebab040cb9680e277b5e8c61d22f\"",
+    "https://api.github.com/repos/GladysAssistant/Gladys/contributors?per_page=100": "W/\"db7ff4ebec3692245388ba1a246fd98c3d23e97c107c338f93b11aa039e98bde\"",
+    "https://api.github.com/repos/GladysAssistant/Gladys/pulls?state=closed&per_page=100&sort=updated&direction=desc": "\"3d9a7287a18a92a292306b6a0443ee8bec61000e0e422015b1d79906aa068435\"",
+    "https://api.github.com/repos/GladysAssistant/Gladys/pulls?state=open&per_page=100&sort=updated&direction=desc": "\"fa24a2c71b7790478a999096edbba21282214e2b5cd7c5ab0a874ebdfc4265ad\"",
+    "https://api.github.com/repos/GladysAssistant/Gladys/releases?per_page=30": "W/\"2dc8323a2f5e22c3776d6ddb76d2d74e7d958091a3e85c09cc69c35fa0e0f0a6\"",
+    "https://api.github.com/repos/GladysAssistant/Gladys/stats/commit_activity": "W/\"6d95201fdf845e0397f93354950c22d8685e0caa07440f0c74b161f8524423b5\"",
+    "https://api.github.com/repos/GladysAssistant/v4-website/stats/commit_activity": "W/\"251be040cc4e4d98fd4a37f23edd9b1892d10ad1969eabe342eaf6338a2535aa\""
   }
 }
